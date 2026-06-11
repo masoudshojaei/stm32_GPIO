@@ -1,0 +1,2 @@
+../Core/Src/gpio.c:10:6:LED_init	1
+../Core/Src/gpio.c:30:6:LED_Blink_Fast	2
