@@ -42,7 +42,8 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-
+uint8_t output_state_PB8 = 0; // Variable to hold the state of PB8
+uint8_t output_state_PC7 = 0; // Variable to hold the state of PC7
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -86,13 +87,18 @@ int main(void)
   /* Initialize all configured peripherals */
   /* USER CODE BEGIN 2 */
   LED_init(); // Initialize GPIO for LED
+  OUTPUT_init_PB8(); // Initialize GPIO PB8 as OUTPUT
+  OUTPUT_init_PC7(); // Initialize GPIO PC7 as OUTPUT
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    LED_Blink_Fast(); // Blink the LED fast
+    //LED_Blink_Fast(); // Blink the LED fast
+    //output_state_PB8 = OUTPUT_PB8_Blink_Fast(); // Blink the OUTPUT PB8 fast
+    //output_state_PC7 = OUTPUT_PC7_Blink_Fast(); // Blink the OUTPUT PC7 fast
+    Police_Blink_Fast(); // Blink the OUTPUT PC7 and PB8 in a police light pattern
     /* USER CODE END WHILE */
     
     /* USER CODE BEGIN 3 */
