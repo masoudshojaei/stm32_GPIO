@@ -86,13 +86,22 @@ int main(void)
   /* Initialize all configured peripherals */
   /* USER CODE BEGIN 2 */
   LED_init(); // Initialize GPIO for LED
+  BUTTON_init_PC13(); // Initialize GPIO for button
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    LED_Blink_Fast(); // Blink the LED fast
+    if (BUTTON_read_PC13()==0)
+    {
+      LED_Blink_Fast(); // Blink the LED fast
+    }
+    else 
+    {
+      LED_RESET(); // Turn off the LED
+    }
     /* USER CODE END WHILE */
     
     /* USER CODE BEGIN 3 */

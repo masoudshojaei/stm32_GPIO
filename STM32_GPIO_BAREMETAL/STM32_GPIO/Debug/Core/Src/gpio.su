@@ -1,2 +1,5 @@
 ../Core/Src/gpio.c:10:6:LED_init	4	static
 ../Core/Src/gpio.c:30:6:LED_Blink_Fast	16	static
+../Core/Src/gpio.c:36:6:BUTTON_init_PC13	4	static
+../Core/Src/gpio.c:50:9:BUTTON_read_PC13	4	static
+../Core/Src/gpio.c:54:6:LED_RESET	4	static

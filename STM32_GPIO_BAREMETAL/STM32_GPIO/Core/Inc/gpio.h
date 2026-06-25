@@ -10,5 +10,7 @@
 
 void LED_init (void);
 void LED_Blink_Fast(void);
-
+void BUTTON_init_PC13(void);
+uint8_t BUTTON_read_PC13(void);
+void LED_RESET(void);
 #endif /* INC_GPIO_H_ */
