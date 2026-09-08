@@ -1,2 +1,2 @@
-# stm32_GPIO
+# STM32_GPIO
 In this repository I can find how to configure GPIO (both input and output)
